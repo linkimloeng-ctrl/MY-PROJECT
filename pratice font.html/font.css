@@ -1,0 +1,22 @@
+*{
+    margin: 15px;
+    padding: auto;
+}
+
+
+.line{
+    color: red;
+    font-size: 100%;
+}
+
+.title{
+     font-family: Verdana, Geneva, Tahoma, sans-serif;
+     font-size: 24px;
+     margin: 10px;
+}
+.description{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 15px;
+    margin: 10px;
+}
+    
